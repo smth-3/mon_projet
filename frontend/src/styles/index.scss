@@ -1,0 +1,208 @@
+//src/styles/index.scss
+@import "react-toastify/dist/ReactToastify.css";
+@import "react-modal-video/css/modal-video.css";
+@import "swiper/css/bundle";
+@import "aos/dist/aos.css";
+
+@import "../../public/assets/css/animate.min.css";
+@import "../../public/assets/css/aos.css";
+@import "../../public/assets/css/bootstrap.min.css";
+@import "../../public/assets/css/default-icons.css";
+@import "../../public/assets/css/flaticon-skillgro-new.css";
+@import "../../public/assets/css/flaticon-skillgro.css";
+@import "../../public/assets/css/fontawesome-all.min.css";
+@import "../../public/assets/css/spacing.css";
+@import "../../public/assets/css/plyr.css";
+@import "../../public/assets/css/tg-cursor.css";
+@import "../../public/assets/scss/main.scss";
+
+/* Styles pour le bouton de déconnexion */
+.logout-btn {
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 10px;
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.logout-btn:hover {
+  background-color: #f5f5f5;
+}
+
+/* Espacement entre les boutons */
+.mr-10 {
+  margin-right: 10px;
+}
+
+/* Menu responsive */
+@media (max-width: 1199px) {
+  .tgmenu__action {
+    display: flex;
+    align-items: center;
+  }
+  
+  .login-btn {
+    margin-left: 15px;
+  }
+}
+
+/* src/styles/toast.css */
+.Toastify__toast-container {
+  font-family: 'Poppins', sans-serif;
+  width: auto;
+  max-width: 450px;
+}
+
+.Toastify__toast {
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.Toastify__toast--success {
+  background: #38a169;
+}
+
+.Toastify__toast--error {
+  background: #e53e3e;
+}
+
+.Toastify__toast-body {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+}
+
+.course-item.active .course-item-link {
+    background-color: #f8f9fa;
+    border-left: 4px solid #0056b3;
+    font-weight: 600;
+    color: #202124;
+    transition: all 0.2s ease-in-out;
+    padding: 5px;
+}
+/* CONTENEUR PRINCIPAL */
+        .lesson__next-prev-button {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #eaeaea;
+            gap: 15px;
+        }
+
+        /* STYLE COMMUN POUR LES BOUTONS */
+        .prev-btn, .next-btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 14px 28px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            border: 1px solid #e9ecef;
+            font-size: 16px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* EFFET DE SURVOL COMMUN */
+        .prev-btn:hover, .next-btn:hover {
+            background-color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            color: #007bff;
+            border-color: #007bff;
+        }
+
+        /* ICÔNES */
+        .prev-btn i, .next-btn i {
+            transition: transform 0.3s ease;
+        }
+
+        /* BOUTON PRÉCÉDENT */
+        .prev-btn {
+            padding-left: 24px;
+            padding-right: 28px;
+        }
+
+        .prev-btn i {
+            margin-right: 10px;
+        }
+
+        .prev-btn:hover i {
+            transform: translateX(-4px);
+        }
+
+        /* BOUTON SUIVANT */
+        .next-btn {
+            padding-left: 28px;
+            padding-right: 24px;
+        }
+
+        .next-btn i {
+            margin-left: 10px;
+        }
+
+        .next-btn:hover i {
+            transform: translateX(4px);
+        }
+
+        /* EFFET DE CLAQUE */
+        .prev-btn:active, .next-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* INDICATEUR VISUEL POUR ÉTAT ACTIF */
+        .prev-btn::after, .next-btn::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #007bff;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: bottom right;
+        }
+
+        .prev-btn:hover::after, .next-btn:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+
+        /* VERSION AVEC DÉGRADÉ DE COULEUR (OPTIONNEL) */
+        .prev-btn.gradient, .next-btn.gradient {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .prev-btn.gradient:hover, .next-btn.gradient:hover {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .lesson__next-prev-button {
+                flex-direction: column;
+            }
+            
+            .prev-btn, .next-btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .prev-btn {
+                order: 2;
+            }
+            
+            .next-btn {
+                order: 1;
+                margin-bottom: 15px;
+            }
+        }
